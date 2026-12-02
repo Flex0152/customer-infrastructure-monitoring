@@ -8,6 +8,9 @@
 *.tfstate
 *.tfstate.*
 
+# plan files 
+*.tfplan
+
 # Crash-Logs and Override-Files
 crash.log
 crash.*.log
