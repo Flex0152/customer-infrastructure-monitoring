@@ -1,0 +1,36 @@
+# ====================
+# Terraform
+# ====================
+# local provider plugins and cache
+**/.terraform/*
+
+# State-Files
+*.tfstate
+*.tfstate.*
+
+# Crash-Logs and Override-Files
+crash.log
+crash.*.log
+override.tf 
+override.tf.json
+*_override.tf 
+*_override.tf.json
+
+# ====================
+# Ansible
+# ====================
+# automatically generated inventory file
+ansible/inventory/hosts.yml
+
+# logs 
+*.retry
+
+# Vaults
+.vault_pass
+*vault_pass*
+
+# =======================
+# General / Editor / OS 
+# =======================
+.DS_Store
+.vscode/
