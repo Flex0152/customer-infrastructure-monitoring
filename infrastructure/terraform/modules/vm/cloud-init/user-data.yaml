@@ -1,0 +1,20 @@
+#cloud-config
+
+users:
+  - name: ${username}
+    groups:
+      - sudo
+    shell: /bin/bash
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    lock_passwd: true
+    ssh_authorized_keys:
+      - ${ssh_public_key}
+
+ssh_pwauth: false
+
+packages:
+  - python3
+  - qemu-guest-agent
+
+runcmd:
+  - systemctl enable --now qemu-guest-agent
