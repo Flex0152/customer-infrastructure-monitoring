@@ -1,5 +1,7 @@
 # Customer Infrastructure Monitoring
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A hands-on DevOps project demonstrating the automated provisioning, configuration, and monitoring of a fictional customer's IT infrastructure.
 
 The project simulates a service provider responsible for monitoring customer infrastructure, detecting service disruptions, and maintaining operational visibility through a centralized monitoring platform.
@@ -243,3 +245,8 @@ Each scenario will be documented alongside its expected behavior, observed resul
 This project is a personal learning and portfolio project. All customer information and infrastructure scenarios are fictional.
 
 The environment is intended for demonstration and experimentation and is not designed as a production-ready monitoring platform.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
