@@ -37,3 +37,6 @@ ansible/inventory/hosts.yml
 # =======================
 .DS_Store
 .vscode/
+__pycache__/
+venv/
+.venv/
