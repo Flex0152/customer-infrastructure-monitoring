@@ -1,0 +1,9 @@
+---
+- name: Configure web server
+  hosts: webserver-01
+  become: true
+
+  roles:
+    - role: common
+      tags: 
+        - common

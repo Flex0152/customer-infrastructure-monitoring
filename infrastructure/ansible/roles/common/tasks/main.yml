@@ -1,0 +1,15 @@
+---
+- name: Ensure the system is up to date
+  apt: 
+    update_cache: yes
+    upgrade: yes
+
+- name: Install common packages
+  apt:
+    name:
+      - git
+      - python3-venv
+      - python3-pip
+      - python3
+      - podman
+    state: present
