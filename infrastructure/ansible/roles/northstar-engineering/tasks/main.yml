@@ -1,0 +1,20 @@
+---
+- name: clone repo
+  git:
+    repo: 'https://github.com/Flex0152/customer-infrastructure-monitoring.git'
+    dest: /opt/customer-infrastructure-monitoring
+
+- name: Install pipx
+  apt:
+    name: pipx
+    state: present
+
+- name: podman-compose via pipx installieren
+  become: true
+  become_user: admin
+  community.general.pipx:
+    name: podman-compose
+    state: latest
+
+
+
