@@ -6,7 +6,7 @@ services:
       - "127.0.0.1:8000:8000"
 
   webserver:
-    image: nginx:1.31.2
+    image: docker.io/nginx:1.31.2
     ports:
       - 8080:80
     volumes:
