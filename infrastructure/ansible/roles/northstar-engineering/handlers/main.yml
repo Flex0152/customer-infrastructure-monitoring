@@ -1,0 +1,9 @@
+---
+- name: recreate project
+  become: true
+  become_user: admin
+  ansible.builtin.command:
+    cmd: podman compose up -d --force-recreate
+    chdir: /opt/customer-infrastructure-monitoring/northstar-engineering
+  environment:
+    PATH: "/home/admin/.local/bin:{{ ansible_facts['env']['PATH'] | default('/usr/local/bin:/usr/bin:/bin') }}"

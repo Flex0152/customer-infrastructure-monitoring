@@ -3,6 +3,7 @@
   git:
     repo: 'https://github.com/Flex0152/customer-infrastructure-monitoring.git'
     dest: /opt/customer-infrastructure-monitoring
+  notify: recreate project
 
 - name: Install pipx
   apt:
@@ -26,5 +27,3 @@
     PATH: "/home/admin/.local/bin:{{ ansible_facts['env']['PATH'] | default('/usr/local/bin:/usr/bin:/bin') }}"
   register: compose_result
   changed_when: "'Created' in compose_result.stdout or 'Starting' in compose_result.stdout or 'Pulling' in compose_result.stdout"
-  
-
