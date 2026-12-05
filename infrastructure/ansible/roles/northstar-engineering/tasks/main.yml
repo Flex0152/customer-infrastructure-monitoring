@@ -16,5 +16,15 @@
     name: podman-compose
     state: latest
 
-
+- name: start compose stack
+  become: true
+  become_user: admin
+  ansible.builtin.command:
+    cmd: podman compose up -d
+    chdir: /opt/customer-infrastructure-monitoring/northstar-engineering
+  environment:
+    PATH: "/home/admin/.local/bin:{{ ansible_facts['env']['PATH'] | default('/usr/local/bin:/usr/bin:/bin') }}"
+  register: compose_result
+  changed_when: "'Created' in compose_result.stdout or 'Starting' in compose_result.stdout or 'Pulling' in compose_result.stdout"
+  
 
