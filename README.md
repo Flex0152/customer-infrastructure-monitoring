@@ -186,12 +186,11 @@ Each scenario will be documented alongside its expected behavior, observed resul
 
 ### Phase 2 — Customer Deployment
 
-- [ ] Implement common Ansible role
-- [ ] Implement Nginx role
-- [ ] Deploy fictional customer website
+- [x] Implement common Ansible role
+- [x] Deploy fictional customer website
 - [ ] Configure health check endpoint
-- [ ] Verify service availability
-- [ ] Validate configuration idempotency
+- [x] Verify service availability
+- [x] Validate configuration idempotency
 
 ### Phase 3 — Monitoring Deployment
 
