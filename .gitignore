@@ -23,7 +23,7 @@ override.tf.json
 # Ansible
 # ====================
 # automatically generated inventory file
-ansible/inventory/hosts.yml
+infrastructure/ansible/inventory/hosts.yml
 
 # logs 
 *.retry
