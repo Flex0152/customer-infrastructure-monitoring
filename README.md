@@ -45,8 +45,8 @@ Infrastructure provisioning and configuration management are handled separately 
 | Terraform | Infrastructure provisioning | Implemented |
 | Ansible | Configuration management | Initial setup completed |
 | Debian 13 | Server operating system | Implemented |
-| Nginx | Customer web service | Planned |
-| Docker Compose | Monitoring stack deployment | Planned |
+| Nginx | Customer web service | Implemented |
+| Podman Compose | Monitoring stack deployment | Planned |
 | Prometheus | Metrics collection and alert evaluation | Planned |
 | Grafana | Visualization and dashboards | Planned |
 | Node Exporter | System metrics | Planned |
